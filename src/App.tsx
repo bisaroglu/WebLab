@@ -5,12 +5,38 @@ import './App.css'
 
 function App() {
   return (
-    <div>
-      <h1>Web Tasarimi ve Programlama</h1>
-      <h2>Lab-1</h2>
-      <p>Ad Soyad: Dogus Bisaroglu</p>
-      <p>Öğrenci No: 230541041</p>
-    </div>
+    <>
+      <header>
+        <nav>
+          <ul>
+            <li><a href="#hakkimda">Hakkimda </a></li>
+            <li><a href="#projeler">Projeler </a></li>
+            <li><a href="#iletisim">Iletisim </a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main>
+        <section id="hakkimda">
+          <h2>Hakkimda </h2>
+
+        </section>
+
+        <section id="projeler">
+          <h2>Projelerim </h2>
+
+        </section>
+
+        <section id="iletisim">
+          <h2>Iletisim </h2>
+
+        </section>
+      </main>
+
+      <footer>
+        <p>&copy; 2025 Ad Soyad. Tum haklari saklidir.</p>
+      </footer>
+    </>
   )
 }
 
